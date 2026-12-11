@@ -1,0 +1,28 @@
+Decanter — run Windows apps and games on your Mac
+
+Installing
+1. Drag Decanter.app into your Applications folder.
+2. Open it. The first time, macOS says it can't verify Decanter (it isn't notarized by Apple).
+   Click Done, then open System Settings > Privacy & Security, scroll down, and click
+   "Open Anyway" next to Decanter. Enter your password and click Open. You only do this once.
+
+First steps
+- On Apple Silicon Macs, Decanter asks to install Apple's Rosetta 2 if it's missing
+  (Wine needs it). macOS asks for your password.
+- Click "Install Wine" (about 190 MB download).
+- Click Install (bottom left) and choose Steam. Decanter makes a Steam bottle, installs Steam,
+  and sets up D3DMetal (downloads its engine once, about 480 MB).
+- Sign in to Steam with your own account and install games. They appear in the Steam bottle;
+  click a game's tile to play.
+- Decanter updates itself (Decanter > Check for Updates…).
+
+Good to know
+- Needs macOS 14 or later. D3DMetal needs Apple Silicon (M1 or later); Intel Macs use DXVK.
+- Everything Decanter downloads, and your bottles and games, live in
+  ~/Library/Application Support/Decanter.
+- Games with kernel anti-cheat (Vanguard, some EasyAntiCheat/BattlEye titles) won't run.
+- A game's first launch can show a black screen for a while: shaders are being prepared.
+
+D3DMetal is Apple software from the Game Porting Toolkit, included under Apple's licence
+(Decanter.app/Contents/Resources/D3DMetal/License.rtf). It may only be shared for free
+(non-commercially) and used on Apple computers. Don't sell or charge for Decanter.
